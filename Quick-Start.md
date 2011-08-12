@@ -1,5 +1,3 @@
-## Quick Start
-
 **Step 1:** Download and unzip Helps to one of the PowerShell module
 directories. See `$env:PSModulePath`:
 
