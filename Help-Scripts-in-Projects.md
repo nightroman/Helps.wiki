@@ -11,3 +11,10 @@
 
 * Help is created for the module cmdlets.
 * The script contains test blocks that test help examples (by `Test-Helps`).
+
+## FarNet.PowerShellFar (cmdlets registered dynamically)
+
+[PowerShellFar.dll-Help.ps1](http://code.google.com/p/farnet/source/browse/trunk/PowerShellFar/Commands/PowerShellFar.dll-Help.ps1)
+
+* Help is created for the cmdlets registered dynamically.
+* Examples of `Merge-Helps` used for deriving help of child cmdlets from parent cmdlets.
