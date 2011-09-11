@@ -5,7 +5,7 @@
 * Help is created for the module functions.
 * This is the example of a localized help script.
 
-## Mdbc (PowerShell module)
+## Mdbc (binary module)
 
 [Mdbc.dll-Help.ps1](https://github.com/nightroman/Mdbc/blob/master/en-US/Mdbc.dll-Help.ps1)
 
