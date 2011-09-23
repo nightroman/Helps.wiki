@@ -1,7 +1,7 @@
-
+    . Helps.ps1
     New-Helps -Provider FileSystem
 
-This command creates the help script
+These commands create the help script template:
 
     # FileSystem provider help
     @{
@@ -41,9 +41,6 @@ This command creates the help script
             }
         )
         links = @(
-            @{
-                text = ''
-                URI = ''
-            }
+            @{ text = ''; URI = '' }
         )
     }
