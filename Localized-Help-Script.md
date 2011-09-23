@@ -1,4 +1,3 @@
-
     New-Helps -Provider FileSystem -LocalizedData data
 
 This command creates the template hashtable to be used in several localized
@@ -54,9 +53,6 @@ This command creates the template hashtable to be used in several localized
             }
         )
         links = @(
-            @{
-                text = ''
-                URI = ''
-            }
+            @{ text = ''; URI = '' }
         )
     }
