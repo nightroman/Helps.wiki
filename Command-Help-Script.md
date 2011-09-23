@@ -1,6 +1,7 @@
-    New-Helps -Command Get-Item
+    . Helps.ps1
+    New-Helps Get-Item
 
-This command creates the help script
+These commands create the help script template:
 
     # Get-Item command help
     @{
@@ -49,9 +50,6 @@ This command creates the help script
             }
         )
         links = @(
-            @{
-                text = ''
-                URI = ''
-            }
+            @{ text = ''; URI = '' }
         )
     }
