@@ -1,9 +1,10 @@
 ## Helps (script, this project)
 
-[Helps.ps1-Help.ps1](https://github.com/nightroman/Helps/blob/master/Demo/Helps.ps1-Help.ps1)
+* [Helps.ps1-Help.ps1 - common skeleton for all cultures](https://github.com/nightroman/Helps/blob/master/Demo/Helps.ps1-Help.ps1)
+    * [en-US/Helps.ps1-Help.psd1 - English content](https://github.com/nightroman/Helps/blob/master/Demo/en-US/Helps.ps1-Help.psd1)
+    * [ru-RU/Helps.ps1-Help.psd1 - Russian content](https://github.com/nightroman/Helps/blob/master/Demo/ru-RU/Helps.ps1-Help.psd1)
 
-* Help is created for the script and its functions.
-* This is the example of a localized help script.
+Help is created for the script and its functions. This is the example of a localized help script skeleton and several content scripts.
 
 ## Invoke-Build (script and functions)
 
