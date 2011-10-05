@@ -1,6 +1,6 @@
 ## Helps (script, this project)
 
-[Helps-Help.ps1](https://github.com/nightroman/Helps/blob/master/Demo/Helps-Help.ps1)
+[Helps.ps1-Help.ps1](https://github.com/nightroman/Helps/blob/master/Demo/Helps.ps1-Help.ps1)
 
 * Help is created for the script and its functions.
 * This is the example of a localized help script.
