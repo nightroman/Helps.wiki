@@ -16,9 +16,9 @@ localized help script skeleton and several content scripts.
 
 This help script uses pre-formatted text for all topics. This is arguably the
 simplest way, in particular because it is literally WYSIWYG. But it requires an
-editor that can format text 80 columns width. Proper indentation should be used
-as well, for example, for the most of topics it should be 4 columns but other
-topics like parameters should use 8.
+editor that can format text 80 columns width (well, this can be done manually,
+too...). Proper indentation should be used as well, for example, for the most
+of topics it should be 4 columns but other topics like parameters should use 8.
 
 ## Mdbc (binary module)
 
