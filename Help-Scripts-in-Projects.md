@@ -4,7 +4,8 @@
     * [en-US/Helps.ps1-Help.psd1 - English content](https://github.com/nightroman/Helps/blob/master/Demo/en-US/Helps.ps1-Help.psd1)
     * [ru-RU/Helps.ps1-Help.psd1 - Russian content](https://github.com/nightroman/Helps/blob/master/Demo/ru-RU/Helps.ps1-Help.psd1)
 
-Help is created for the script and its functions. This is the example of a localized help script skeleton and several content scripts.
+Help is created for the script and its functions. This is the example of a
+localized help script skeleton and several content scripts.
 
 ## Invoke-Build (script and functions)
 
@@ -12,6 +13,12 @@ Help is created for the script and its functions. This is the example of a local
 
 * Help is created for the script and its functions.
 * Help is in English only.
+
+This help script uses pre-formatted text for all topics. This is arguably the
+simplest way, in particular because it is literally WYSIWYG. But it requires an
+editor that can format text 80 columns width. Proper indentation should be used
+as well, for example, for the most of topics it should be 4 columns but other
+topics like parameters should use 8.
 
 ## Mdbc (binary module)
 
