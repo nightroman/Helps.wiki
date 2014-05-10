@@ -1,8 +1,13 @@
+These commands
+
+```PowerShell
     . Helps.ps1
     New-Helps Get-Item
+```
 
-These commands create the help script template:
+create the help script template:
 
+```PowerShell
     # Get-Item command help
     @{
         command = 'Get-Item'
@@ -53,3 +58,5 @@ These commands create the help script template:
             @{ text = ''; URI = '' }
         )
     }
+```
+---
