@@ -1,4 +1,4 @@
-## Helps (script, this project)
+### Helps (script, this project)
 
 * [Helps.ps1-Help.ps1 - common skeleton for all cultures](https://github.com/nightroman/Helps/blob/master/Demo/Helps-Help.ps1)
     * [en-US/Helps.ps1-Help.psd1 - English content](https://github.com/nightroman/Helps/blob/master/Demo/en-US/Helps-Help.psd1)
@@ -7,7 +7,7 @@
 Help is created for the script and its functions. This is the example of a
 localized help script skeleton and several content scripts.
 
-## Invoke-Build (script and functions)
+### Invoke-Build (script and functions)
 
 [Invoke-Build.ps1-Help.ps1](https://github.com/nightroman/Invoke-Build/blob/master/Invoke-Build-Help.ps1)
 
@@ -20,14 +20,14 @@ editor that can format text 80 columns width (well, this can be done manually,
 too...). Proper indentation should be used as well, for example, for the most
 of topics it should be 4 columns but other topics like parameters should use 8.
 
-## Mdbc (binary module)
+### Mdbc (binary module)
 
 [Mdbc.dll-Help.ps1](https://github.com/nightroman/Mdbc/blob/master/Module/en-US/Mdbc.dll-Help.ps1)
 
 * Help is created for module cmdlets.
 * The script contains test blocks that test help examples (it is done by `Test-Helps`).
 
-## FarNet.PowerShellFar (cmdlets registered manually)
+### FarNet.PowerShellFar (cmdlets registered manually)
 
 [PowerShellFar.dll-Help.ps1](http://code.google.com/p/farnet/source/browse/trunk/PowerShellFar/Commands/PowerShellFar.dll-Help.ps1)
 
