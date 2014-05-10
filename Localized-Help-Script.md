@@ -1,8 +1,14 @@
-    New-Helps -Provider FileSystem -LocalizedData data
+These commands
 
-This command creates the template hashtable to be used in several localized
+```PowerShell
+    . Helps.ps1
+    New-Helps -Provider FileSystem -LocalizedData data
+```
+
+create the template hashtable to be used in several localized
 *.psd1* files and the help script with references to the localized data
 
+```PowerShell
     # FileSystem provider data
     $data = @{
         FileSystemSynopsis = ''
@@ -56,3 +62,5 @@ This command creates the template hashtable to be used in several localized
             @{ text = ''; URI = '' }
         )
     }
+```
+---
