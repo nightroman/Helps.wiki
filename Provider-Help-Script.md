@@ -1,8 +1,13 @@
+These commands
+
+```PowerShell
     . Helps.ps1
     New-Helps -Provider FileSystem
+```
 
-These commands create the help script template:
+create the help script template:
 
+```PowerShell
     # FileSystem provider help
     @{
         provider = 'FileSystem'
@@ -44,3 +49,5 @@ These commands create the help script template:
             @{ text = ''; URI = '' }
         )
     }
+```
+---
