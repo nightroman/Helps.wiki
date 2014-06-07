@@ -27,6 +27,7 @@ localized help script skeleton and several content scripts.
 
 * Help is created for module cmdlets.
 * The script contains test blocks that test help examples (it is done by `Test-Helps`).
+* Help contains a lot of pieces shared between cmdlets with variables and `Merge-Helps`.
 
 ### FarNet.PowerShellFar (cmdlets registered manually)
 
