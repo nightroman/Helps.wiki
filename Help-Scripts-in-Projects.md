@@ -14,9 +14,9 @@ pre-formatted indented paragraphs.
 
 ### Helps (script, this project)
 
-* [Helps.ps1-Help.ps1 - common skeleton for all cultures](https://github.com/nightroman/Helps/blob/master/Demo/Helps-Help.ps1)
-    * [en-US/Helps.ps1-Help.psd1 - English content](https://github.com/nightroman/Helps/blob/master/Demo/en-US/Helps-Help.psd1)
-    * [ru-RU/Helps.ps1-Help.psd1 - Russian content](https://github.com/nightroman/Helps/blob/master/Demo/ru-RU/Helps-Help.psd1)
+* [Helps.ps1-Help.ps1 - common skeleton for all cultures](https://github.com/nightroman/Helps/blob/master/Help/Helps-Help.ps1)
+    * [en-US/Helps.ps1-Help.psd1 - English content](https://github.com/nightroman/Helps/blob/master/Help/en-US/Helps-Help.psd1)
+    * [ru-RU/Helps.ps1-Help.psd1 - Russian content](https://github.com/nightroman/Helps/blob/master/Help/ru-RU/Helps-Help.psd1)
 
 Help is created for the script and its functions. This is the example of a
 localized help script skeleton and several content scripts.
