@@ -1,20 +1,21 @@
 **Step 1:**
-An easy way to get and update the package is
-[NuGet.exe Command Line](http://nuget.codeplex.com/releases):
+Helps is distributed as the NuGet package [Helps](https://www.nuget.org/packages/Helps).
+Download it to the current location as the directory *"Helps"* by this PowerShell command:
 
-    NuGet install Helps
+    Invoke-Expression (New-Object Net.WebClient).DownloadString('https://raw.github.com/nightroman/Helps/master/Download.ps1')
 
-Alternatively, manually download and unzip the latest package from
-[Downloads](https://github.com/nightroman/Helps/downloads).
+Alternatively, download it by NuGet tools or [directly](http://nuget.org/api/v2/package/Helps).
+In the latter case rename the package to *".zip"* and unzip. Use the package
+subdirectory *"tools"*.
 
-Copy *Helps.ps1* (and one of its help files *Helps.ps1-Help.xml*) to one of the
-system path directories. Then the script can be dot-sourced from the command
-line or scripts just by name.
+Copy *Helps.ps1* and one of its help files *Helps-Help.xml* to a directory
+included in the system path. Then the script can be dot-sourced from the
+command line or scripts just by name:
 
     . Helps.ps1
 
-Alternatively, *Helps.ps1* and *Helps.ps1-Help.xml* can be located anywhere,
-say, in *C:/Scripts/Helps*. Then the script is dot-sourced using its path.
+Alternatively, *Helps.ps1* and *Helps-Help.xml* can be located anywhere, say,
+in *C:/Scripts/Helps*. Then the script should be dot-sourced using its path:
 
     . C:/Scripts/Helps/Helps.ps1
 
