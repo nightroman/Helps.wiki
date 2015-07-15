@@ -31,7 +31,7 @@ localized help script skeleton and several content scripts.
 
 ### FarNet.PowerShellFar (cmdlets registered manually)
 
-[PowerShellFar.dll-Help.ps1](http://code.google.com/p/farnet/source/browse/trunk/PowerShellFar/Commands/PowerShellFar.dll-Help.ps1)
+[PowerShellFar.dll-Help.ps1](https://github.com/nightroman/FarNet/blob/master/PowerShellFar/Commands/PowerShellFar.dll-Help.ps1)
 
 * Help is created for cmdlets added to a runspace on creation.
 * The script uses `Merge-Helps` for deriving help of child cmdlets from parent cmdlets.
