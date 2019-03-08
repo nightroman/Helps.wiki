@@ -1,6 +1,6 @@
-### Invoke-Build (script and functions)
+## Invoke-Build (script and functions)
 
-[Invoke-Build.ps1-Help.ps1](https://github.com/nightroman/Invoke-Build/blob/master/Invoke-Build-Help.ps1)
+[Invoke-Build.ps1-Help.ps1](https://github.com/nightroman/Invoke-Build/blob/master/InvokeBuild-Help.ps1)
 
 * Help is created for the script and its functions.
 * Help is in English only.
@@ -12,7 +12,7 @@ as well, for example, for the most of topics it should be 4 columns but other
 topics like parameters should use 8. If this is not convenient then do not use
 pre-formatted indented paragraphs.
 
-### Helps (script, this project)
+## Helps (script, this project)
 
 * [Helps.ps1-Help.ps1 - common skeleton for all cultures](https://github.com/nightroman/Helps/blob/master/Help/Helps-Help.ps1)
     * [en-US/Helps.ps1-Help.psd1 - English content](https://github.com/nightroman/Helps/blob/master/Help/en-US/Helps-Help.psd1)
@@ -21,7 +21,7 @@ pre-formatted indented paragraphs.
 Help is created for the script and its functions. This is the example of a
 localized help script skeleton and several content scripts.
 
-### Mdbc (binary module)
+## Mdbc (binary module)
 
 [Mdbc.dll-Help.ps1](https://github.com/nightroman/Mdbc/blob/master/Module/en-US/Mdbc.dll-Help.ps1)
 
@@ -29,7 +29,7 @@ localized help script skeleton and several content scripts.
 * The script contains test blocks that test help examples (it is done by `Test-Helps`).
 * Help contains a lot of pieces shared between cmdlets with variables and `Merge-Helps`.
 
-### FarNet.PowerShellFar (cmdlets registered manually)
+## FarNet.PowerShellFar (cmdlets registered manually)
 
 [PowerShellFar.dll-Help.ps1](https://github.com/nightroman/FarNet/blob/master/PowerShellFar/Commands/PowerShellFar.dll-Help.ps1)
 
