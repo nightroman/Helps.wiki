@@ -1,53 +1,52 @@
 These commands
 
-```PowerShell
-    . Helps.ps1
-    New-Helps -Provider FileSystem
+```powershell
+. Helps.ps1
+New-Helps -Provider FileSystem
 ```
 
 create the help script template:
 
-```PowerShell
-    # FileSystem provider help
-    @{
-        provider = 'FileSystem'
-        drives = ''
-        synopsis = ''
-        description = ''
-        capabilities = 'Filter, ShouldProcess'
-        tasks = @(
-            @{
-                title = ''
-                description = ''
-                examples = @(
-                    @{
-                        #title = ''
-                        introduction = ''
-                        code = {
-                        }
-                        remarks = ''
-                        test = { . $args[0] }
+```powershell
+# FileSystem
+@{
+    provider = 'FileSystem'
+    drives = ''
+    synopsis = ''
+    description = ''
+    capabilities = 'Filter, ShouldProcess'
+    tasks = @(
+        @{
+            title = ''
+            description = ''
+            examples = @(
+                @{
+                    #title = ''
+                    introduction = ''
+                    code = {
                     }
-                )
-            }
-        )
-        parameters = @(
-            @{
-                name = ''
-                type = ''
-                description = ''
-                cmdlets = ''
-                values = @(
-                    @{
-                        value = ''
-                        description = ''
-                    }
-                )
-            }
-        )
-        links = @(
-            @{ text = ''; URI = '' }
-        )
-    }
+                    remarks = ''
+                    test = { . $args[0] }
+                }
+            )
+        }
+    )
+    parameters = @(
+        @{
+            name = ''
+            type = ''
+            description = ''
+            cmdlets = ''
+            values = @(
+                @{
+                    value = ''
+                    description = ''
+                }
+            )
+        }
+    )
+    links = @(
+        @{ text = ''; URI = '' }
+    )
+}
 ```
----
