@@ -1,11 +1,11 @@
-These commands
+Use these commands
 
 ```powershell
 . Helps.ps1
 New-Helps Get-Item
 ```
 
-create the help script template:
+to create the help script template:
 
 ```powershell
 ### Get-Item
@@ -58,4 +58,25 @@ create the help script template:
         @{ text = ''; URI = '' }
     )
 }
+```
+
+## `parameters`
+
+The field `parameters` is a hashtable.
+
+Keys are parameter names.
+
+Values are strings or hashtables.
+Strings are simple parameters descriptions.
+Hashtables may describe more parameter details:
+
+```powershell
+    parameters = @{
+        MyParameter = @{
+            description = '...'
+            default = '...'
+            wildcard = $true
+            required = $true
+        }
+    }
 ```
