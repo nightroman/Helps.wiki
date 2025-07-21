@@ -1,6 +1,6 @@
 ## Invoke-Build (script and functions)
 
-[Invoke-Build.ps1-Help.ps1](https://github.com/nightroman/Invoke-Build/blob/master/InvokeBuild-Help.ps1)
+[Invoke-Build.ps1-Help.ps1](https://github.com/nightroman/Invoke-Build/blob/main/Help.ps1)
 
 * Help is created for the script and its functions.
 * Help is in English only.
@@ -14,16 +14,16 @@ pre-formatted indented paragraphs.
 
 ## Helps (script, this project)
 
-* [Helps.ps1-Help.ps1 - common skeleton for all cultures](https://github.com/nightroman/Helps/blob/master/Help/Helps-Help.ps1)
-    * [en-US/Helps.ps1-Help.psd1 - English content](https://github.com/nightroman/Helps/blob/master/Help/en-US/Helps-Help.psd1)
-    * [ru-RU/Helps.ps1-Help.psd1 - Russian content](https://github.com/nightroman/Helps/blob/master/Help/ru-RU/Helps-Help.psd1)
+* [Helps.ps1-Help.ps1 - common skeleton for all cultures](https://github.com/nightroman/Helps/blob/main/Help/Helps-Help.ps1)
+    * [en-US/Helps.ps1-Help.psd1 - English content](https://github.com/nightroman/Helps/blob/main/Help/en-US/Helps-Help.psd1)
+    * [ru-RU/Helps.ps1-Help.psd1 - Russian content](https://github.com/nightroman/Helps/blob/main/Help/ru-RU/Helps-Help.psd1)
 
 Help is created for the script and its functions. This is the example of a
 localized help script skeleton and several content scripts.
 
 ## Mdbc (binary module)
 
-[Mdbc.dll-Help.ps1](https://github.com/nightroman/Mdbc/blob/master/Module/en-US/Mdbc.dll-Help.ps1)
+[Mdbc.dll-Help.ps1](https://github.com/nightroman/Mdbc/blob/main/Module/en-US/Mdbc-Help.ps1)
 
 * Help is created for module cmdlets.
 * The script contains test blocks that test help examples (it is done by `Test-Helps`).
@@ -31,7 +31,7 @@ localized help script skeleton and several content scripts.
 
 ## FarNet.PowerShellFar (cmdlets registered manually)
 
-[PowerShellFar.dll-Help.ps1](https://github.com/nightroman/FarNet/blob/master/PowerShellFar/Commands/PowerShellFar.dll-Help.ps1)
+[PowerShellFar.dll-Help.ps1](https://github.com/nightroman/FarNet/blob/main/PowerShellFar/Commands/PowerShellFar.dll-Help.ps1)
 
 * Help is created for cmdlets added to a runspace on creation.
 * The script uses `Merge-Helps` for deriving help of child cmdlets from parent cmdlets.
